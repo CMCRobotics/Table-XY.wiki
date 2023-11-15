@@ -1,6 +1,4 @@
-# Table-XY
-
-## General 
+# General 
 This Project details the activities, steps for building/programming a Table-XY.
 
 All files, elements etc are extracted from https://www.instructables.com/4xiDraw/
